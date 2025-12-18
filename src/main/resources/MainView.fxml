@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Label?>
+
+
+<BorderPane fx:controller="com.brovdij.minesweeper.presentation.MainController"
+            xmlns:fx="http://javafx.com/fxml">
+
+
+    <top>
+        <Label text="Minesweeper" style="-fx-font-size: 20px; -fx-padding: 10;"
+               BorderPane.alignment="CENTER" />
+    </top>
+
+
+    <center>
+        <GridPane fx:id="grid" alignment="CENTER" hgap="2" vgap="2" />
+    </center>
+</BorderPane>
